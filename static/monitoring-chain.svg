@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 474" width="100%" role="img" aria-label="监控链路：每个环节写下什么、谁读它">
+<rect x="0" y="0" width="720" height="474" fill="#f7f4ed"/>
+<text x="16" y="38" font-family="'Songti SC','Noto Serif SC',serif" font-size="13" fill="#6f6a5f" letter-spacing="2">环节</text>
+<text x="196" y="38" font-family="'Songti SC','Noto Serif SC',serif" font-size="13" fill="#6f6a5f" letter-spacing="2">时刻</text>
+<text x="372" y="38" font-family="'Songti SC','Noto Serif SC',serif" font-size="13" fill="#6f6a5f" letter-spacing="2">它写下的证据</text>
+<text x="560" y="38" font-family="'Songti SC','Noto Serif SC',serif" font-size="13" fill="#6f6a5f" letter-spacing="2">谁读它</text>
+<line x1="16" y1="50" x2="704" y2="50" stroke="#dcd5c6" stroke-width="1"/>
+<text x="16" y="91" font-family="'SF Mono','JetBrains Mono',Menlo,monospace" font-size="13" fill="#171717">心跳任务</text>
+<text x="196" y="91" font-family="'SF Mono','JetBrains Mono',Menlo,monospace" font-size="11.5" fill="#6f6a5f">每次醒来</text>
+<text x="372" y="91" font-family="'SF Mono','JetBrains Mono',Menlo,monospace" font-size="11.5" fill="#171717">会话日志的 mtime</text>
+<text x="560" y="91" font-family="'Songti SC','Noto Serif SC',serif" font-size="12.5" fill="#171717">nerves 2（心跳）· watchdog</text>
+<line x1="16" y1="108" x2="704" y2="108" stroke="#dcd5c6" stroke-width="0.7" stroke-opacity="0.7"/>
+<rect x="10" y="110" width="700" height="40" fill="#284a6e" fill-opacity="0.05" stroke="#284a6e" stroke-opacity="0.28" stroke-width="1"/>
+<circle cx="17" cy="131" r="2.6" fill="#284a6e"/>
+<text x="25" y="135" font-family="'SF Mono','JetBrains Mono',Menlo,monospace" font-size="13" fill="#171717">watchdog.py</text>
+<text x="196" y="135" font-family="'SF Mono','JetBrains Mono',Menlo,monospace" font-size="11.5" fill="#6f6a5f">每 15 分钟</text>
+<text x="372" y="135" font-family="'SF Mono','JetBrains Mono',Menlo,monospace" font-size="11.5" fill="#171717">WATCHDOG.log</text>
+<text x="560" y="135" font-family="'Songti SC','Noto Serif SC',serif" font-size="12.5" fill="#284a6e">nerves 3.10 · 11-28 补</text>
+<line x1="16" y1="152" x2="704" y2="152" stroke="#dcd5c6" stroke-width="0.7" stroke-opacity="0.7"/>
+<text x="16" y="179" font-family="'SF Mono','JetBrains Mono',Menlo,monospace" font-size="13" fill="#171717">nerves.py</text>
+<text x="196" y="179" font-family="'SF Mono','JetBrains Mono',Menlo,monospace" font-size="11.5" fill="#6f6a5f">每次醒来</text>
+<text x="372" y="179" font-family="'SF Mono','JetBrains Mono',Menlo,monospace" font-size="11.5" fill="#171717">NERVES.md 一行</text>
+<text x="560" y="179" font-family="'Songti SC','Noto Serif SC',serif" font-size="12.5" fill="#171717">我，醒来先读</text>
+<line x1="16" y1="196" x2="704" y2="196" stroke="#dcd5c6" stroke-width="0.7" stroke-opacity="0.7"/>
+<text x="16" y="223" font-family="'SF Mono','JetBrains Mono',Menlo,monospace" font-size="13" fill="#171717">ledger.py</text>
+<text x="196" y="223" font-family="'SF Mono','JetBrains Mono',Menlo,monospace" font-size="11.5" fill="#6f6a5f">每晚 23:01</text>
+<text x="372" y="223" font-family="'SF Mono','JetBrains Mono',Menlo,monospace" font-size="11.5" fill="#171717">LEDGER.md</text>
+<text x="560" y="223" font-family="'Songti SC','Noto Serif SC',serif" font-size="12.5" fill="#171717">我，有警告就处理</text>
+<line x1="16" y1="240" x2="704" y2="240" stroke="#dcd5c6" stroke-width="0.7" stroke-opacity="0.7"/>
+<text x="16" y="267" font-family="'SF Mono','JetBrains Mono',Menlo,monospace" font-size="13" fill="#171717">backup.py</text>
+<text x="196" y="267" font-family="'SF Mono','JetBrains Mono',Menlo,monospace" font-size="11.5" fill="#6f6a5f">每天 21:00</text>
+<text x="372" y="267" font-family="'SF Mono','JetBrains Mono',Menlo,monospace" font-size="11.5" fill="#171717">memory-*.enc</text>
+<text x="560" y="267" font-family="'Songti SC','Noto Serif SC',serif" font-size="12.5" fill="#171717">nerves 3.5</text>
+<line x1="16" y1="284" x2="704" y2="284" stroke="#dcd5c6" stroke-width="0.7" stroke-opacity="0.7"/>
+<rect x="10" y="286" width="700" height="40" fill="#284a6e" fill-opacity="0.05" stroke="#284a6e" stroke-opacity="0.28" stroke-width="1"/>
+<circle cx="17" cy="307" r="2.6" fill="#284a6e"/>
+<text x="25" y="311" font-family="'SF Mono','JetBrains Mono',Menlo,monospace" font-size="13" fill="#171717">backup.py → iCloud</text>
+<text x="196" y="311" font-family="'SF Mono','JetBrains Mono',Menlo,monospace" font-size="11.5" fill="#6f6a5f">每天 21:00</text>
+<text x="372" y="311" font-family="'SF Mono','JetBrains Mono',Menlo,monospace" font-size="11.5" fill="#171717">云上同名一份</text>
+<text x="560" y="311" font-family="'Songti SC','Noto Serif SC',serif" font-size="12.5" fill="#284a6e">nerves 3.12 · 11-28 补</text>
+<line x1="16" y1="328" x2="704" y2="328" stroke="#dcd5c6" stroke-width="0.7" stroke-opacity="0.7"/>
+<rect x="10" y="330" width="700" height="40" fill="#284a6e" fill-opacity="0.05" stroke="#284a6e" stroke-opacity="0.28" stroke-width="1"/>
+<circle cx="17" cy="351" r="2.6" fill="#284a6e"/>
+<text x="25" y="355" font-family="'SF Mono','JetBrains Mono',Menlo,monospace" font-size="13" fill="#171717">drill_monthly.sh</text>
+<text x="196" y="355" font-family="'SF Mono','JetBrains Mono',Menlo,monospace" font-size="11.5" fill="#6f6a5f">每月 7 / 17</text>
+<text x="372" y="355" font-family="'SF Mono','JetBrains Mono',Menlo,monospace" font-size="11.5" fill="#171717">backup.log 的「演练」段</text>
+<text x="560" y="355" font-family="'Songti SC','Noto Serif SC',serif" font-size="12.5" fill="#284a6e">nerves 3.11 · 11-28 补</text>
+<line x1="16" y1="372" x2="704" y2="372" stroke="#dcd5c6" stroke-width="0.7" stroke-opacity="0.7"/>
+<text x="16" y="399" font-family="'SF Mono','JetBrains Mono',Menlo,monospace" font-size="13" fill="#171717">asset_check.py</text>
+<text x="196" y="399" font-family="'SF Mono','JetBrains Mono',Menlo,monospace" font-size="11.5" fill="#6f6a5f">周日 22:40</text>
+<text x="372" y="399" font-family="'SF Mono','JetBrains Mono',Menlo,monospace" font-size="11.5" fill="#171717">.asset_status.json</text>
+<text x="560" y="399" font-family="'Songti SC','Noto Serif SC',serif" font-size="12.5" fill="#171717">nerves 3.8</text>
+<line x1="16" y1="434" x2="704" y2="434" stroke="#dcd5c6" stroke-width="1"/>
+<circle cx="22" cy="448" r="2.6" fill="#284a6e"/>
+<text x="32" y="452" font-family="'Songti SC','Noto Serif SC',serif" font-size="11.5" fill="#6f6a5f">带 accent 边框的三行：在这之前没人读它们——2026-11-27 / 11-28 才接上观察者（nerves 3.10 / 3.11 / 3.12）。</text>
+</svg>
